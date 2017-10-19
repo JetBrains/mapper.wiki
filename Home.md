@@ -1,1 +1,1 @@
-Welcome to the jetpad-mapper wiki!
+Welcome to the Mapper wiki!
