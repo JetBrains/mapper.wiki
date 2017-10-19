@@ -1,10 +1,10 @@
-# JetBrains Mappers MVC Framework
+# JetBrains Mapper MVC Framework
 
 ## Introduction
 
 Modern web (and not only web) applications contain a lot of UI code. Until recently, such code was usually written in an ad-hoc way. As a result,
 it was bloated, buggy, leaked memory, and was hard to maintain. In this article, I will overview common problems in UI development, and present the
-JetPad Mapper framework, a solution to these problems which was developed internally at JetBrains as part of a product which is currently under development.
+JetBrains Mapper framework, a solution to these problems which was developed internally at JetBrains as part of a product which is currently under development.
 
 ## UI development and its problems
 
